@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="form">
+        <input type="color" id="color-picker">
+        <label for="select-scheme-input">Select palette</label>
+        <select id="select-scheme-input">
+            <option value="">Select color scheme</option>
+            <option value="monochrome">Monochrome</option>
+            <option value="monochrome-dark">Monochrome dark</option>"
+            <option value="monochrome-light">Monochrome light</option>
+            <option value="analogic">Analogic</option>
+            <option value="complement">Complement</option>
+            <option value="analogic-complement">Analogic complement</option>
+            <option value="triad">Triad</option>
+            <option value="quad">Quad</option>
+        </select>
+        <button id="submit-btn">Generate color palette</button>
+    </form>
+    <div id="palette-area" class="palette-area">
+        <!-- <div class="color-band"></div>
+        <div class="color-band"></div>
+        <div class="color-band"></div>
+        <div class="color-band"></div>
+        <div class="color-band"></div> -->
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
